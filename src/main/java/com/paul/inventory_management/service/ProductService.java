@@ -40,7 +40,7 @@ public class ProductService {
 		Product product = productMapper.toEntity(dto, category);
 		
 		product.setStatus(Status.ACTIVE);
-		
+	
 		Product savedProduct = productRepository.save(product);
 		
 		return productMapper.toDTO(savedProduct);
