@@ -5,6 +5,7 @@ import java.math.BigDecimal;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Positive;
+import jakarta.validation.constraints.PositiveOrZero;
 
 public record ProductCreateDTO(
 		
@@ -33,7 +34,7 @@ public record ProductCreateDTO(
 		int stock,
 		
 		@NotNull(message = "Minimum stock is required")
-		@Positive(message = "Minimum stock have to be greater than zero or zero")
+		@PositiveOrZero(message = "Minimum stock have to be greater than zero or zero")
 		int minimumStock,
 		
 		String imgUrl,

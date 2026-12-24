@@ -20,10 +20,7 @@ public record ProductUpdateDTO(
 		
 		@Positive(message = "Sale price have to be greater than zero")
 		BigDecimal salePrice,
-		
-		@Positive(message = "Stock have to be greater than zero")
-		int stock,
-		
+
 		@Positive(message = "Minimum stock have to be greater than zero or zero")
 		Integer minimumStock,
 		

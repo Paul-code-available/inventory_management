@@ -30,7 +30,7 @@ public class ProductSupplier {
 	private Long id;
 	
 	private BigDecimal supplierPrice;
-	private BigDecimal supplierSku;
+	private String supplierSku;
 	
 	private Integer leadTimeDays;
 	

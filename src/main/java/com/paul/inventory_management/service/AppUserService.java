@@ -79,6 +79,10 @@ public class AppUserService {
 		if (appUserRepository.existsByStatus(id)) {
 			throw new BusinessRuleException("Can not update a user inactive");
 		}
+
+		if (user.getStatus() == Status.INACTIVE) {
+			throw new BusinessRuleException("Can not update a user inactive");
+		}
 		
 		if (dto.email() != null && !dto.email().isBlank() && !dto.email().isBlank()) {
 			if (appUserRepository.existsByEmailAndIdNot(dto.email(), id)) {
@@ -106,7 +110,7 @@ public class AppUserService {
 			user.setPassword(dto.password());
 		}
 		
-		if (dto.role() != null || dto.role() != 0) {
+		if (dto.role() != null && dto.role() != 0) {
 			
 			Role newRole = roleRepository.findById(dto.role()).orElseThrow(() -> new ResourceNotFoundException("Role not found with id " + dto.role()));
 			

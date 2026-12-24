@@ -59,7 +59,7 @@ public class JwtService {
 
             return Long.valueOf(subject);
 
-        } catch (JwtException | NumberFormatException ex) {
+        } catch (JwtException | IllegalArgumentException ex) {
             return null;
         }
     }

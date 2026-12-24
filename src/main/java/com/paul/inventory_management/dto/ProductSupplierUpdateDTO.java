@@ -10,13 +10,9 @@ public record ProductSupplierUpdateDTO(
 		@Positive(message = "El precio del proveedor debe ser mayor a 0")
 		BigDecimal supplierPrice,
 		
-		BigDecimal supplierSku,
+		String supplierSku,
 		
-		Integer leadTimeDays,
-		
-		Long productId,
-		
-		Long supplierId
+		Integer leadTimeDays
 
 		) {
 

@@ -61,7 +61,6 @@ public class ProductServiceTest {
 		        "Descripción del producto",
 		        new BigDecimal("100.00"),
 		        new BigDecimal("150.00"),
-		        10,
 		        5,
 		        "https://ejemplo.com/imagen.jpg",
 		        1L

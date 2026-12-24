@@ -12,7 +12,7 @@ public record ProductSupplierCreateDTO(
 		BigDecimal supplierPrice,
 		
 		@NotNull(message = "Supplier sku cannot be blank")
-		BigDecimal supplierSku,
+		String supplierSku,
 		
 		@NotNull(message = "El tiempo de entrega es obligatorio")
 		Integer leadTimeDays,

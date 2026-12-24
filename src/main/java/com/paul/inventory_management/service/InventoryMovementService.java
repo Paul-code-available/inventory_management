@@ -89,18 +89,16 @@ public class InventoryMovementService {
 				throw new BusinessRuleException("Quantity cannot be cero");
 			
 			}
+
+			if (product.getStock() + inventoryMovement.getQuantity() < 0) {
+				throw new BusinessRuleException("Stock cannot be negative");
+			}
 			
 			inventoryMovement.setStockBefore(product.getStock());
 			
 			product.setStock(product.getStock() + inventoryMovement.getQuantity());
 			
 			inventoryMovement.setStockAfter(product.getStock());
-			
-		} 
-		
-		if (product.getStock() <= product.getMinimumStock()) {
-			
-			// throw new BusinessRuleException("");
 			
 		}
 		
